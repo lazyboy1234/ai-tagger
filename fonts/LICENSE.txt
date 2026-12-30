@@ -1,0 +1,6 @@
+Subset, self-hosted fonts. All three are licensed under the SIL Open Font License 1.1
+(https://openfontlicense.org).
+
+montserrat.woff2               Copyright The Montserrat Project Authors
+instrument-serif-italic.woff2  Copyright The Instrument Serif Project Authors
+jetbrains-mono.woff2           Copyright The JetBrains Mono Project Authors
